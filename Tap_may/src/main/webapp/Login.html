@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Login</title>
+    <style>
+      /* 🌈 Gradient background */
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #2b1055, #7597de);
+        font-family: "Poppins", sans-serif;
+        color: lightblue;
+      }
+
+      /* 💎 Glass card */
+      form {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 30px;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        padding: 50px 70px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 30px rgba(255, 0, 255, 0.3);
+        transition: all 0.4s ease;
+      }
+
+      form:hover {
+        transform: scale(1.02);
+        box-shadow: 0 0 40px rgba(255, 0, 255, 0.5);
+      }
+
+      fieldset {
+        border: none;
+        text-align: center;
+      }
+
+      legend {
+        font-size: 35px;
+        color: pink;
+        text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff33cc, 0 0 20px #ff66cc;
+        margin-bottom: 20px;
+      }
+
+      table {
+        margin: 0 auto;
+      }
+
+      label {
+        font-size: 1rem;
+        font-weight: 500;
+      }
+
+      input[type="text"],
+      input[type="password"] {
+        width: 200px;
+        padding: 10px;
+        border-radius: 15px;
+        border: none;
+        outline: none;
+        font-size: 18px;
+        margin: 5px 0;
+        background: rgba(255, 255, 255, 0.2);
+        color: aqua;
+        text-align: center;
+        transition: all 0.3s ease;
+      }
+
+      input[type="text"]:focus,
+      input[type="password"]:focus {
+        background: rgba(255, 255, 255, 0.4);
+        box-shadow: 0 0 10px #ff66cc;
+      }
+
+      input[type="submit"] {
+        background: linear-gradient(135deg, #ff66cc, #ff0099);
+        border: none;
+        padding: 10px 25px;
+        border-radius: 30px;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 10px;
+      }
+
+      input[type="submit"]:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 20px #ff33cc;
+      }
+
+      p {
+        margin-top: 20px;
+        font-size: 1rem;
+      }
+
+      a {
+        color: #00eaff;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+      }
+
+      a:hover {
+        color: #ff66cc;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="callingServlet" method="post">
+      <fieldset>
+        <legend>User Login</legend>
+        <table>
+          <tr>
+            <td><label>UserName</label></td>
+            <td><input type="text" name="username" /></td>
+          </tr>
+          <tr>
+            <td><label>Password</label></td>
+            <td><input type="password" name="password" /></td>
+          </tr>
+          <tr>
+            <td colspan="2" style="text-align: center">
+              <input type="submit" value="Login" />
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+
+    <p>Don't Have An Account? <a href="register.html">Register</a></p>
+  </body>
+</html>

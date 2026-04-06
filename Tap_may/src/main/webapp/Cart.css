@@ -1,0 +1,232 @@
+/* ========== Google Font ========== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* ========== Global Styles ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fff5e6, #ffe7d1);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* ========== Cart Container ========== */
+.cart-container {
+  background: #fff;
+  width: 100%;
+  max-width: 750px;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  padding: 30px 25px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========== Title ========== */
+.cart-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-align: center;
+  color: #ff5200;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+/* ========== Empty Cart ========== */
+.empty-cart {
+  text-align: center;
+  color: #777;
+  font-size: 1rem;
+  padding: 40px 0;
+}
+
+/* ========== Cart Row ========== */
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff9f5;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+  border: 1px solid #ffe2cc;
+}
+
+.cart-row:hover {
+  transform: scale(1.02);
+  background: #fff3e6;
+}
+
+/* ========== Left Section ========== */
+.cart-left {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.item-price, .item-total {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 3px 0;
+}
+
+/* ========== Right Section ========== */
+.cart-right {
+  display: flex;
+  align-items: center;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qty-btn {
+  background: #ff5200;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  width: 30px;
+  height: 30px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.qty-btn:hover:not(:disabled) {
+  background: #ff7733;
+  transform: scale(1.1);
+}
+
+.qty-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.qty-display {
+  background: #fff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #ffd0a8;
+  font-weight: 500;
+  min-width: 35px;
+  text-align: center;
+}
+
+/* ========== Remove Button ========== */
+.remove-btn {
+  background: #fff;
+  color: #ff2d2d;
+  border: 1px solid #ff2d2d;
+  border-radius: 8px;
+  padding: 5px 12px;
+  margin-left: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+  background: #ff2d2d;
+  color: #fff;
+}
+
+/* ========== Cart Summary ========== */
+.cart-summary {
+  border-top: 2px dashed #ffd3b3;
+  padding-top: 20px;
+  margin-top: 25px;
+  text-align: right;
+}
+
+.cart-summary h3 {
+  font-size: 1.3rem;
+  color: #333;
+  font-weight: 600;
+}
+
+/* ========== Buttons ========== */
+.add-more, .checkout {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-more {
+  background: #fff;
+  color: #ff5200;
+  border: 2px solid #ff5200;
+}
+
+.add-more:hover {
+  background: #ff5200;
+  color: #fff;
+}
+
+.checkout {
+  background: #ff5200;
+  color: #fff;
+  float: right;
+}
+
+.checkout:hover {
+  background: #ff7733;
+  transform: translateY(-2px);
+}
+
+/* ========== Responsive Design ========== */
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  .cart-container {
+    padding: 20px;
+  }
+
+  .cart-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .cart-summary h3 {
+    text-align: left;
+  }
+
+  .checkout {
+    width: 100%;
+    margin-top: 10px;
+    float: none;
+  }
+
+  .add-more {
+    width: 100%;
+  }
+}

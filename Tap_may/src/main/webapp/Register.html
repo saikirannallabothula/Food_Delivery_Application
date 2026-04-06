@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Registration</title>
+    <style>
+      /* 🌈 Background with a soft glowing violet-blue gradient */
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #2d00f7, #6a00f4, #8e2de2, #4a00e0);
+        font-family: "Poppins", sans-serif;
+        color: white;
+        animation: gradientShift 8s ease infinite alternate;
+      }
+
+      @keyframes gradientShift {
+        0% {
+          background-position: left;
+        }
+        100% {
+          background-position: right;
+        }
+      }
+
+      /* 🌟 Center form with glassmorphism */
+      form {
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 25px;
+        padding: 50px 80px;
+        backdrop-filter: blur(15px);
+        box-shadow: 0 0 30px rgba(138, 43, 226, 0.6);
+        border: 2px solid rgba(255, 255, 255, 0.25);
+        transition: all 0.4s ease;
+      }
+
+      form:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 50px rgba(138, 43, 226, 0.9);
+      }
+
+      /* ✨ Heading with glowing text shadow */
+      h1 {
+        text-align: center;
+        margin-bottom: 35px;
+        color: #e0b0ff;
+        text-shadow: 0 0 10px #a259ff, 0 0 25px #6a00f4, 0 0 45px #9d4edd;
+        font-size: 2.4rem;
+        letter-spacing: 1.2px;
+      }
+
+      table {
+        margin: 0 auto;
+      }
+
+      /* 🟣 Larger label font size */
+      label {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #f2e7fe;
+        text-shadow: 0 0 10px #7b2cbf;
+      }
+
+      /* 💬 Input fields with bigger placeholder font */
+      input[type="text"],
+      input[type="password"],
+      input[type="email"],
+      input[type="number"] {
+        width: 250px;
+        padding: 12px;
+        margin: 8px 0;
+        border-radius: 30px;
+        border: none;
+        outline: none;
+        background: rgba(255, 255, 255, 0.15);
+        color: white;
+        text-align: center;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+      }
+
+      input::placeholder {
+        color: #d8b4ff;
+        font-size: 1.05rem;
+        letter-spacing: 0.5px;
+      }
+
+      input[type="text"]:focus,
+      input[type="password"]:focus,
+      input[type="email"]:focus,
+      input[type="number"]:focus {
+        background: rgba(255, 255, 255, 0.3);
+        box-shadow: 0 0 15px #b388ff;
+        transform: scale(1.03);
+      }
+
+      /* 💎 Glowing submit button */
+      input[type="submit"] {
+        background: linear-gradient(135deg, #7209b7, #4361ee);
+        border: none;
+        padding: 14px 40px;
+        margin-top: 20px;
+        border-radius: 30px;
+        color: white;
+        font-size: 1.2rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.4s ease;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        box-shadow: 0 0 20px rgba(114, 9, 183, 0.5);
+      }
+
+      input[type="submit"]:hover {
+        transform: scale(1.12);
+        box-shadow: 0 0 40px rgba(114, 9, 183, 0.9);
+        background: linear-gradient(135deg, #9d4edd, #4895ef);
+      }
+
+      /* 📱 Responsive for small screens */
+      @media (max-width: 600px) {
+        form {
+          padding: 30px 40px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        input[type="number"] {
+          width: 200px;
+          font-size: 1rem;
+        }
+
+        label {
+          font-size: 1rem;
+        }
+
+        h1 {
+          font-size: 1.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <form action="callingServlet">
+      <h1>User Registration Form</h1>
+      <table>
+        <tr>
+          <td><label>Name</label></td>
+          <td>
+            <input type="text" name="name" placeholder="Enter your name" />
+          </td>
+        </tr>
+        <tr>
+          <td><label>UserName</label></td>
+          <td>
+            <input
+              type="text"
+              name="username"
+              placeholder="Choose a username"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label>Password</label></td>
+          <td>
+            <input
+              type="password"
+              name="password"
+              placeholder="Enter your password"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label>Email</label></td>
+          <td>
+            <input type="email" name="email" placeholder="Enter your email" />
+          </td>
+        </tr>
+        <tr>
+          <td><label>Phone</label></td>
+          <td>
+            <input
+              type="number"
+              name="phone"
+              placeholder="Enter phone number"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label>Address</label></td>
+          <td>
+            <input
+              type="text"
+              name="address"
+              placeholder="Enter your address"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="text-align: center">
+            <input type="submit" value="Register" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
